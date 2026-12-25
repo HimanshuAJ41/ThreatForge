@@ -83,7 +83,7 @@ A production-ready, full-stack malware analysis and threat intelligence platform
 
 ### 1. Clone & Configure
 ```bash
-git clone <repo>
+git clone https://github.com/HimanshuAJ41/ThreatForge
 cd threatforge
 cp .env.example .env
 # Edit .env with your API keys
