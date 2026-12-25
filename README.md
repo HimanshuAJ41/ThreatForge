@@ -2,6 +2,17 @@
 
 A production-ready, full-stack malware analysis and threat intelligence platform built with React, Flask, Neo4j, Redis/Celery, and Claude AI.
 
+<p align="center">
+<img width="1916" height="937" alt="image" src="https://github.com/user-attachments/assets/b0237dc4-e8a7-403a-972f-da3b5a07675d" />
+<img width="1919" height="937" alt="image" src="https://github.com/user-attachments/assets/3135513a-8168-4c95-aabc-19fc26415e8d" />
+<img width="1919" height="934" alt="image" src="https://github.com/user-attachments/assets/8650039a-4334-40d9-80dd-970957c6bb2e" />
+<img width="1919" height="941" alt="image" src="https://github.com/user-attachments/assets/9b0c4160-7d31-4c82-bc44-42d251cd2c7f" />
+<img width="1919" height="936" alt="image" src="https://github.com/user-attachments/assets/8b8b028e-ab17-4cbf-8190-448711e916bf" />
+<img width="1742" height="745" alt="image" src="https://github.com/user-attachments/assets/c0ae1ee7-cba6-4baf-98dd-90a3b72b8cb2" />
+<img width="1919" height="938" alt="image" src="https://github.com/user-attachments/assets/3c4b8b3f-00b4-4653-b343-6c84ec24b89f" />
+<img width="1919" height="935" alt="image" src="https://github.com/user-attachments/assets/2e808783-4aa4-4d9c-976e-77af227cedc4" />
+</p>
+
 ## Architecture
 
 ```
