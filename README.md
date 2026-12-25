@@ -3,41 +3,46 @@
 A production-ready, full-stack malware analysis and threat intelligence platform built with React, Flask, Neo4j, Redis/Celery, and Claude AI.
 
 <p align="center">
-  <img src="https://github.com" alt="ThreatForge SOC Dashboard" width="100%" />
+  <img src="https://github.com/user-attachments/assets/b0237dc4-e8a7-403a-972f-da3b5a07675d" alt="ThreatForge SOC Dashboard" width="100%" />
 </p>
 
-<details open>
-  <summary><b>📸 Platform Screenshots (Scroll Horizontally →)</b></summary>
+<details>
+  <summary><b>📸 View More Platform Screenshots (Threat Graph, Pipeline, Reports & MISP)</b></summary>
   <br />
   <table>
     <tr>
       <td align="center">
-        <img src="https://github.com" alt="Threat Intelligence Graph" width="320" /><br />
-        <b>Threat Intelligence Graph</b>
+        <img src="https://github.com/user-attachments/assets/3135513a-8168-4c95-aabc-19fc26415e8d" alt="Threat Intelligence Graph" /><br />
+        <b>Threat Intelligence Graph (Neo4j + D3.js)</b>
       </td>
       <td align="center">
-        <img src="https://github.com" alt="Upload and Scan Configuration" width="320" /><br />
-        <b>Upload & Scan Config</b>
+        <img src="https://github.com/user-attachments/assets/8650039a-4334-40d9-80dd-970957c6bb2e" alt="Upload and Scan Configuration" /><br />
+        <b>Malware Upload & Scan Configuration</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://github.com/user-attachments/assets/9b0c4160-7d31-4c82-bc44-42d251cd2c7f" alt="Pipeline Orchestration Engine" /><br />
+        <b>Pipeline Orchestration Engine</b>
       </td>
       <td align="center">
-        <img src="https://github.com" alt="Pipeline Orchestration Engine" width="320" /><br />
-        <b>Pipeline Orchestration</b>
+        <img src="https://github.com/user-attachments/assets/8b8b028e-ab17-4cbf-8190-448711e916bf" alt="Live Analysis Log" /><br />
+        <b>Live Analysis Log & Threat Score</b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="https://github.com/user-attachments/assets/c0ae1ee7-cba6-4baf-98dd-90a3b72b8cb2" alt="Malware Analysis Report" /><br />
+        <b>Detailed Malware Analysis Report</b>
       </td>
       <td align="center">
-        <img src="https://github.com" alt="Live Analysis Log" width="320" /><br />
-        <b>Live Analysis Log</b>
-      </td>
-      <td align="center">
-        <img src="https://github.com" alt="Malware Analysis Report" width="320" /><br />
-        <b>Malware Analysis Report</b>
-      </td>
-      <td align="center">
-        <img src="https://github.com" alt="MISP Threat Intelligence Feed" width="320" /><br />
-        <b>MISP Threat Intel Feed</b>
+        <img src="https://github.com/user-attachments/assets/2e808783-4aa4-4d9c-976e-77af227cedc4" alt="MISP Threat Intelligence" /><br />
+        <b>MISP Threat Intelligence Feed</b>
       </td>
     </tr>
   </table>
 </details>
+
 ## Architecture
 
 ```
